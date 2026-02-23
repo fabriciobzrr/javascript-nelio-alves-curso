@@ -1,0 +1,26 @@
+body {
+  font-size: 1rem;
+}
+
+#form-control {
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+#form-control input {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+}
+
+#imc-form {
+  max-width: 250px;
+  margin-bottom: 2rem;
+}
+
+#resultado {
+  width: 250px;
+  font-weight: bold;
+  font-size: 2rem;
+  text-align: center;
+}
